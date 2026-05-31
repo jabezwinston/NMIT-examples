@@ -1,0 +1,37 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+ 
+	<card id="card1" title="Weather Forecast"> 
+		<p>
+			<table columns="3" align="LCC">
+				<tr>
+					<td>Date</td><td>F&apos;cast</td><td>T &#xB0;C</td>
+				</tr>
+				<tr>
+					<td>M 6/7</td><td><img src="rainy.wbmp" alt="rain"/></td>
+					<td>25&#xB0;C</td>
+				</tr>
+				<tr>
+					<td>T 6/8</td><td><img src="partcldy.wbmp" alt="part cldy"/></td>
+					<td>27&#xB0;C</td>
+				</tr>
+				<tr>
+					<td>W 6/9</td><td><img src="cloudy.wbmp" alt="cloudy"/></td>
+					<td>24&#xB0;C</td>
+				</tr>
+				<tr>
+					<td>T 6/10</td><td><img src="rainy.wbmp" alt="rainy"/></td>
+					<td>28&#xB0;C</td>
+				</tr>
+				<tr>
+					<td>F 6/11</td><td><img src="sunny.wbmp" alt="sunny"/></td>
+					<td>29&#xB0;C</td>
+				</tr>
+			</table>
+			
+		</p> 
+	</card> 
+ 
+</wml> 

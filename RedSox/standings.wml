@@ -1,0 +1,148 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.3//EN" "http://www.wapforum.org/DTD/wml13.dtd"> 
+ 
+<wml> 
+ <card id="card1" title="Standings" newcontext="true"> 
+<p>
+ <table columns="4">
+  <tr>
+   <td><small><b> G'fruit </b></small></td>
+   <td><small><b> W </b></small></td>
+   <td><small><b> L </b></small></td>
+   <td><small><b> % </b></small></td>
+  </tr>
+  <tr>
+   <td><small> BAL </small></td>
+   <td><small> 10 </small></td>
+   <td><small> 4 </small></td>
+   <td><small> .714 </small></td>
+  </tr>
+  <tr>
+   <td><small> Reds </small></td>
+   <td><small> 10 </small></td>
+   <td><small> 5 </small></td>
+   <td><small> .667 </small></td>
+  </tr>
+  <tr>
+   <td><small> FLA </small></td>
+   <td><small> 9 </small></td>
+   <td><small> 5 </small></td>
+   <td><small> .643 </small></td>
+  </tr>
+  <tr>
+   <td><small> MIN </small></td>
+   <td><small> 10 </small></td>
+   <td><small> 7 </small></td>
+   <td><small> .588 </small></td>
+  </tr>
+  <tr>
+   <td><small> STL </small></td>
+   <td><small> 9 </small></td>
+   <td><small> 6 </small></td>
+   <td><small> .600 </small></td>
+  </tr>
+  <tr>
+   <td><small> CLE </small></td>
+   <td><small> 8 </small></td>
+   <td><small> 6 </small></td>
+   <td><small> .571 </small></td>
+  </tr>
+  <tr>
+   <td><small> LA </small></td>
+   <td><small> 8 </small></td>
+   <td><small> 6 </small></td>
+   <td><small> .571 </small></td>
+  </tr>
+  <tr>
+   <td><small> TEX </small></td>
+   <td><small> 7 </small></td>
+   <td><small> 5 </small></td>
+   <td><small> .583 </small></td>
+  </tr>
+  <tr>
+   <td><small> PIT </small></td>
+   <td><small> 8 </small></td>
+   <td><small> 7 </small></td>
+   <td><small> .533 </small></td>
+  </tr>
+  <tr>
+   <td><small> TOR </small></td>
+   <td><small> 7 </small></td>
+   <td><small> 6 </small></td>
+   <td><small> .538 </small></td>
+  </tr>
+  <tr>
+   <td><small> DET </small></td>
+   <td><small> 7 </small></td>
+   <td><small> 7 </small></td>
+   <td><small> .500 </small></td>
+  </tr>
+  <tr>
+   <td><small> KC </small></td>
+   <td><small> 7 </small></td>
+   <td><small> 7 </small></td>
+   <td><small> .500 </small></td>
+  </tr>
+  <tr>
+   <td><small> NYM </small></td>
+   <td><small> 6 </small></td>
+   <td><small> 7 </small></td>
+   <td><small> .462 </small></td>
+  </tr>
+  <tr>
+   <td><small> PHI </small></td>
+   <td><small> 5 </small></td>
+   <td><small> 6 </small></td>
+   <td><small> .455 </small></td>
+  </tr>
+  <tr>
+   <td><small> NYY </small></td>
+   <td><small> 6 </small></td>
+   <td><small> 8 </small></td>
+   <td><small> .429 </small></td>
+  </tr>
+  <tr>
+   <td><small> MON </small></td>
+   <td><small> 6 </small></td>
+   <td><small> 9 </small></td>
+   <td><small> .400 </small></td>
+  </tr>
+  <tr>
+   <td><small> TB </small></td>
+   <td><small> 4 </small></td>
+   <td><small> 8 </small></td>
+   <td><small> .333 </small></td>
+  </tr>
+  <tr>
+   <td><small> ATL </small></td>
+   <td><small> 4 </small></td>
+   <td><small> 9 </small></td>
+   <td><small> .308 </small></td>
+  </tr>
+  <tr>
+   <td><small> HOU </small></td>
+   <td><small> 3 </small></td>
+   <td><small> 8 </small></td>
+   <td><small> .273 </small></td>
+  </tr>
+  <tr>
+   <td><small><b> BOS </b></small></td>
+   <td><small><b> 4 </b></small></td>
+   <td><small><b> 12 </b></small></td>
+   <td><small><b> .250 </b></small></td>
+  </tr>
+ </table>
+</p>
+ <p><small><anchor title="Menu">Main Menu<go href="index.wml#menu"/></anchor></small></p>
+  </card> 
+   
+  <card id="card2" title=" "> 
+      <do type="prev" label="Back"><prev/></do>
+    <p></p>
+
+
+  </card> 
+ 
+  <!-- Additional <card> elements here. --> 
+ 
+</wml> 

@@ -1,0 +1,67 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+  <card id="card1" title="Minor League Teams" newcontext="true">
+    <p>
+    <do type="accept" label="Go">
+      <noop/>
+    </do>
+
+		<small>Select team:</small></p><p>
+		<select name="date" tabindex="2">
+				<option> </option>
+				<option onpick="#pawtucket">Pawtucket</option>
+				<option onpick="#trenton">Trenton</option>
+				<option onpick="#sarasota">Sarasota</option>
+				<option onpick="minors2.wml#augusta">Augusta</option>
+				<option onpick="minors2.wml#lowell">Lowell</option>
+				<option onpick="minors2.wml#gulfcoast">Gulf Coast</option>
+</select>
+</p>
+ <p><small><anchor title="Menu">Main Menu<go href="index.wml#menu"/></anchor></small>
+</p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+  </card>
+  <card id="pawtucket" title="Pawtucket (AAA)">
+<p><b>Pawtucket Red Sox</b></p>
+    <p align="left"><small>McCoy Stadium <br/>
+One Columbus Avenue<br/> 
+Pawtucket, RI, 02860<br/>
+Phone: (401) 724-7300<br/> 
+Fax: (401) 724-2140 
+    </small></p>
+    <p>
+	  <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="trenton" title="Trenton (AA)">
+<p><b>Trenton Thunder</b></p>
+    <p align="left"><small>Mercer County Waterfront Park <br/>
+One Thunder Road <br/>
+Trenton, NJ, 08611 <br/>
+Phone: (609) 394-3300 <br/>
+Fax: (609) 394-9666 
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="sarasota" title="Sarasota (A)">
+<p><b>Sarasota Red Sox</b></p>
+    <p align="left"><small>Ed Smith Stadium <br/>
+2700 12th Street <br/>
+Sarasota, FL, 34237 <br/>
+Phone: (941) 365-4460 <br/>
+Fax: (941) 365-4217 
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+
+</wml>
+
+

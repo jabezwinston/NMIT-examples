@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.3//EN" "http://www.wapforum.org/DTD/wml13.dtd"> 
+<wml> 
+  	<head>
+		<meta http-equiv="Content-Type" content="text/wml" >
+		</meta>
+	</head>
+  <template> 
+    <!-- Template implementation here. --> 
+    <do type="prev"><prev/></do> 
+  </template> 
+   
+  <card id="card1" title="Portuguese" newcontext="true">
+    <p align="center"> 
+  Os créditos líquidos do Eurosistema às instituições de crédito 
+	(rubrica 5 do activo menos rubricas 2.2, 2.3, 2.4, 2.5 e 4 do passivo) 
+diminuíram EUR 5.1 mil milhões, passando para EUR 154.1 mil milhões. 
+Na quarta-feira, 17 de Abril de 2002, venceu uma operação principal 
+de refinanciamento no valor de EUR 55 mil milhões e foi liquidada uma nova 
+operação no montante de EUR 49 mil milhões. <br/>
+
+O recurso à facilidade permanente de cedência de 
+liquidez (rubrica 5.5 do activo) e à facilidade 
+permanente de depósito (rubrica 2.2 do passivo) 
+foi praticamente nulo (em comparação com EUR 0.1 mil milhões e EUR 1 000 milhões, 
+respectivamente, na semana anterior).
+   </p> 
+  </card> 
+</wml> 

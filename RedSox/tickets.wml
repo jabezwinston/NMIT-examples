@@ -1,0 +1,81 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+  <card id="card1" title="Spring Training Tix">
+		<p><small>Select option:</small></p><p>
+		<select name="date" tabindex="2">
+				<option> </option>
+				<option onpick="#order">Order by Phone</option>
+				<option onpick="#venue">Venue</option>
+				<option onpick="#prices">Prices</option>
+				<option onpick="#directions">Directions</option>
+</select>
+</p>
+ <p><small><anchor title="Menu">Main Menu<go href="index.wml#menu"/></anchor></small>
+</p>
+</card>
+  <card id="venue" title="Venue Info">
+<p><b>City of Palms Park</b></p>
+    <p align="left"><small>2201 Edison Avenue <br/>
+Fort Myers, FL, 33901 <br/>
+Phone: (941) 334-4799 <br/>
+Fax: (941) 334-6060 
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="order" title="Order by Phone">
+<p><small>
+  <a href="wtai://wp/mc;+18777337699">Call Now</a><br/>
+</small>
+</p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="prices" title="Ticket Prices">
+<p><small>Box: $$13<br/>
+Reserved: $$10<br/>
+General Admission: $$6</small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="directions" title="Directions">
+<p><small><anchor title="north">From the North<go href="#north"/></anchor></small></p>
+<p><small><anchor title="south">From the South<go href="#south"/></anchor></small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="north" title="Directions">
+<p><small><b>From the North</b><br/>
+
+Take I-75 South to Tuckers Grade Exit 27. <br/>
+Make a right and travel for approximately one mile. <br/>
+Turn south onto US 41. <br/>
+Continue for approximately 16 miles over the river into Fort Myers. <br/>
+Continue for another 1/2 mile. <br/>
+Turn left onto Victoria. <br/>
+Make third right onto Broadway. <br/></small></p>
+<p>      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="south" title="Directions">
+<p><small>
+<b>From the South</b><br/>
+
+Take I-75 North to Colonial Boulevard Exit 22. <br/>
+Travel west on Colonial for four miles. <br/>
+Travel north on US 41 for 2.4 miles. <br/>
+Make third right onto Edison Avenue. <br/>
+</small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+</wml>
+
+

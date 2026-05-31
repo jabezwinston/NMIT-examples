@@ -1,0 +1,64 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+  <card id="catcher" title="Catcher">
+    <p align="left"><small>
+1. Jason Varitek
+    </small></p>
+    <p><small>
+2. Scott Hatteburg
+    </small></p>
+<p><br/><small><anchor title="Depth Chart">Depth Chart<go href="../depthchart.wml"/></anchor></small></p>
+<p><small><anchor title="Menu">Main Menu<go href="../index.wml#menu"/></anchor></small></p>
+
+</card>
+  <card id="pitcher" title="Pitcher">
+<p><small><anchor title="Starters">Starters<go href="#starters"/></anchor></small></p>
+<p><small><anchor title="Bullpen">Bullpen<go href="#bullpen"/></anchor></small></p>
+<p><br/><small><anchor title="Depth Chart">Depth Chart<go href="../depthchart.wml"/></anchor></small></p>
+<p><small><anchor title="Menu">Main Menu<go href="../index.wml#menu"/></anchor></small></p>
+</card>
+  <card id="starters" title="Starting Pitchers">
+    <p align="left"><small>
+1. Pedro Martinez
+    </small></p>
+    <p><small>
+2. Hideo Nomo
+    </small></p>
+    <p><small>
+3. Frank Castillo
+    </small></p>
+    <p><small>
+4. Tomokazu Ohka
+    </small></p>
+    <p><small>
+5. Tim Wakefield
+    </small></p>
+<p><br/><small><anchor title="Bullpen">Bullpen<go href="#bullpen"/></anchor></small></p>
+<p><br/><small><anchor title="Depth Chart">Depth Chart<go href="../depthchart.wml"/></anchor></small></p>
+<p><small><anchor title="Menu">Main Menu<go href="../index.wml#menu"/></anchor></small></p>
+</card>
+  <card id="bullpen" title="Bullpen Pitchers">
+    <p align="left"><small>
+1. Derek Lowe
+    </small></p>
+    <p><small>
+2. Rod Beck
+    </small></p>
+    <p><small>
+3. Rich Garces
+    </small></p>
+    <p><small>
+4. Rolando Arrojo
+    </small></p>
+    <p><small>
+5. Paxton Crawford
+    </small></p>
+<p><br/><small><anchor title="Starters">Starters<go href="#starters"/></anchor></small></p>
+<p><br/><small><anchor title="Depth Chart">Depth Chart<go href="../depthchart.wml"/></anchor></small></p>
+<p><small><anchor title="Menu">Main Menu<go href="../index.wml#menu"/></anchor></small></p>
+</card>
+</wml>
+
+

@@ -1,0 +1,41 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+  <card id="card1" title="Scoreboard" newcontext="true">
+    <p>
+      <table columns="2">
+        <tr>
+          <td><small><b> Red Sox </b></small></td>
+          <td><small><b> 4 </b></small></td>
+        </tr>
+        <tr>
+          <td><small> Twins </small></td>
+          <td><small> 3 </small></td>
+        </tr>
+      </table>
+    </p>
+    <p align="left" mode="nowrap"><small>
+      <anchor title="Recap">Game Recap<go href="scoreboard.wml#recap0315"/></anchor>
+    </small></p>
+<p><small><anchor title="Menu">Main Menu<go href="index.wml#menu"/></anchor></small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+  </card>
+
+  <card id="recap0315" title="Game Recap">
+    <p align="left"><small>
+      FORT MYERS, FL - Brian Daubach and Lou Merloni hit two-run homers in consecutive innings to rally the Red Sox over the Minnesota Twins, 4-3, at City of Palms Park. 
+    </small></p>
+    <p><small>
+       The win snapped Boston&apos;s eight-game Grapefruit League losing streak.
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+  </card>
+
+</wml>
+
+

@@ -1,0 +1,48 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+  <card id="right" title="Right Field">
+    <p align="left"><small>
+1. Manny Ramirez
+    </small></p>
+    <p><small>
+2. Trot Nixon
+    </small></p>
+<p><br/><small><anchor title="Depth Chart">Depth Chart<go href="../depthchart.wml"/></anchor></small></p>
+<p><small><anchor title="Menu">Main Menu<go href="../index.wml#menu"/></anchor></small></p>
+
+</card>
+  <card id="center" title="Center Field">
+    <p align="left"><small>
+1. Carl Everett
+    </small></p>
+    <p><small>
+2. Darren Lewis
+    </small></p>
+<p><br/><small><anchor title="Depth Chart">Depth Chart<go href="../depthchart.wml"/></anchor></small></p>
+<p><small><anchor title="Menu">Main Menu<go href="../index.wml#menu"/></anchor></small></p>
+</card>
+  <card id="left" title="Left Field">
+    <p align="left"><small>
+1. Trot Nixon
+    </small></p>
+    <p><small>
+2. Troy O'Leary
+    </small></p>
+<p><br/><small><anchor title="Depth Chart">Depth Chart<go href="../depthchart.wml"/></anchor></small></p>
+<p><small><anchor title="Menu">Main Menu<go href="../index.wml#menu"/></anchor></small></p>
+</card>
+  <card id="dh" title="Designated Hitter">
+    <p align="left"><small>
+1. Dante Bichette
+    </small></p>
+    <p><small>
+2. Jose Offerman
+    </small></p>
+<p><br/><small><anchor title="Depth Chart">Depth Chart<go href="../depthchart.wml"/></anchor></small></p>
+<p><small><anchor title="Menu">Main Menu<go href="../index.wml#menu"/></anchor></small></p>
+</card>
+</wml>
+
+

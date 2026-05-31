@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+
+<wml>
+
+	<card id="card1" title="First Card" newcontext="true">
+	<p>
+
+		Card 1 ... <br/>
+
+		<!-- The following variables will not be defined
+		     until the other cards in this deck are entered. 
+		 -->
+
+		card1 var1 = $(card1_var1) <br/>
+		card2 var1 = $(card2_var1) <br/>
+		card3 var1 = $(card3_var1) <br/>
+
+		<do type="accept" name="card2" label="Next Card">
+			<go href="#card2">
+				<setvar name="card1_var1" value="val_1"/>
+			</go>
+		</do>
+
+	</p>
+	</card>
+
+	<card id="card2" title="Second Card">
+	<p>
+
+		Card 2 ... <br/>
+
+		card1 var1 = $(card1_var1) <br/>
+		card2 var1 = $(card2_var1) <br/>
+		card3 var1 = $(card3_var1) <br/>
+
+		<do type="accept" name="card1" label="First Card">
+			<go href="#card1"/>
+		</do>
+
+		<do type="accept" name="card3" label="Third Card">
+			<go href="#card3">
+				<setvar name="card2_var1" value="val_2"/>
+			</go>
+		</do>
+
+		<do type="prev" name="prev2" label="Previous Card">
+			<prev/>
+		</do>
+
+	</p>
+	</card>
+
+	<card id="card3" title="Third Card">
+
+		<onevent type="onenterforward">
+			<refresh>
+				<setvar name="card3_var1" value="val_3"/>
+			</refresh>
+		</onevent>
+		<p>
+
+			Card 3 ... <br/>
+
+			card1 var1 = $(card1_var1) <br/>
+			card2 var1 = $(card2_var1) <br/>
+			card3 var1 = $(card3_var1) <br/>
+
+			<do type="prev" name="prev" label="Previous">
+				<prev/>	
+			</do>
+
+		</p>
+	</card>
+
+</wml>

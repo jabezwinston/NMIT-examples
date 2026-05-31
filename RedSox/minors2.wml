@@ -1,0 +1,43 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+  <card id="augusta" title="Augusta (A)">
+<p><b>Augusta GreenJackets</b></p>
+    <p align="left"><small>Lake Olmstead Stadium <br/>
+78 Milledge Road <br/>
+Augusta, GA, 30904 <br/>
+Phone: (706) 736-7889 <br/>
+Fax: (706) 736-1122 
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="lowell" title="Lowell (A)">
+<p><b>Lowell Spinners</b></p>
+    <p align="left"><small>Edward A. LeLacheur Park <br/>
+450 Aiken Street <br/>
+Lowell, MA, 01852 <br/>
+Phone: (978) 459-2255 <br/>
+Fax: (978) 459-1674 
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="gulfcoast" title="Gulf Coast (A)">
+<p><b>Gulf Coast Red Sox</b></p>
+    <p align="left"><small>City of Palms Park <br/>
+2201 Edison Avenue <br/>
+Fort Myers, FL, 33901 <br/>
+Phone: (941) 334-4799 <br/>
+Fax: (941) 334-6060 
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+</wml>
+
+

@@ -1,0 +1,78 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+  <card id="card1" title="Depth Chart" newcontext="true">
+    <p>
+    <do type="accept" label="Go">
+      <noop/>
+    </do>
+
+		<small>Select position:</small></p><p>
+		<select name="date" tabindex="2">
+				<option> </option>
+				<option onpick="depth/pc.wml#pitcher">Pitcher</option>
+				<option onpick="#first">1st Base</option>
+				<option onpick="#second">2nd Base</option>
+				<option onpick="#short">Short Stop</option>
+				<option onpick="#third">3rd Base</option>
+				<option onpick="depth/pc.wml#catcher">Catcher</option>
+				<option onpick="depth/of.wml#right">Right Field</option>
+				<option onpick="depth/of.wml#center">Center Field</option>
+				<option onpick="depth/of.wml#left">Left Field</option>
+				<option onpick="depth/of.wml#dh">DH</option>
+</select>
+</p>
+ <p><small><anchor title="Menu">Main Menu<go href="index.wml#menu"/></anchor></small>
+</p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+  </card>
+  <card id="first" title="First Base">
+    <p align="left"><small>
+1. Brian Daubach
+    </small></p>
+    <p><small>
+2. Jose Offerman
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="second" title="Second Base">
+    <p align="left"><small>
+1. Jose Offerman
+    </small></p>
+    <p><small>
+2. Mike Lansing
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="third" title="Third Base">
+    <p align="left"><small>
+1. Chris Stynes
+    </small></p>
+    <p><small>
+2. John Valentin
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+  <card id="short" title="Short Stop">
+    <p align="left"><small>
+1. Nomar Garciaparra
+    </small></p>
+    <p><small>
+2. Craig Grebeck
+    </small></p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+</card>
+</wml>
+
+

@@ -1,0 +1,59 @@
+extern function game(game, list)
+{
+	var returngame="Unknown ...";
+
+	if ("0315" == list) {
+		returngame = "TB - 1:05pm";
+	}
+	else if ("0316" == list) {
+		returngame = "PIT - 1:05pm";
+	}
+	else if ("0317" == list) {
+		returngame = "CIN - 1:05pm";
+	}
+	else if ("0318" == list) {
+		returngame = "NYY - 1:05pm";
+	}
+	else if ("0319" == list) {
+		returngame = "MIN - 1:05pm";
+	}
+	else if ("0321" == list) {
+		returngame = "PHI - 1:05pm";
+	}
+	else if ("0322" == list) {
+		returngame = "PIT - 1:05pm";
+	}
+	else if ("0323" == list) {
+		returngame = "CIN - 1:05pm";
+	}
+	else if ("0324" == list) {
+		returngame = "MIN - 1:05pm";
+	}
+	else if ("0325" == list) {
+		returngame = "CIN - 1:05pm";
+	}
+	else if ("0326" == list) {
+		returngame = "TEX - 7:05pm";
+	}
+	else if ("0327" == list) {
+		returngame = "NYY - 1:05pm";
+	}
+	else if ("0328" == list) {
+		returngame = "TB - 1:05pm";
+	}
+	else if ("0329" == list) {
+		returngame = "MIN - 1:05pm";
+	}
+	else if ("0330" == list) {
+		returngame = "at HOU - 8:05pm";
+	}
+	else if ("0331" == list) {
+		returngame = "at MIL - 3:05pm";
+	}
+    WMLBrowser.setVar(game, returngame);
+
+	/*
+ 	 * Make sure the browser updates its display.
+	 */
+	WMLBrowser.refresh();
+};

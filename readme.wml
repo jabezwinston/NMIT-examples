@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http:///www.wapforum.org/DTD/wml_1.1.xml">
+
+<wml>  
+  <card id="card1" title="Examples">
+	<p>
+	Welcome to WAPing:<br/>
+		<a href="#welcome">Text/Image Examples</a><br/>
+		<a href="#apps">Script Examples</a><br/>
+	</p>
+  </card>
+  <card id="apps" title="Script examples"> 
+	<p>
+		<a href="Currency/currency.wml">Currency Calculator</a><br/>
+		<a href="Mortgage/mortgage.wml">Mortgage Calculator</a><br/>
+		<a href="BodyMassIndex/windex.wml">Health Index</a><br/>
+		<a href="Capitals/deck3.wml">Capital Cities</a><br/>
+
+		<do type="prev" label="Back">
+			<prev/>
+		</do>
+	</p>
+  </card>
+  <card id="welcome" title="Text/Image examples">
+	<p>
+		<a href="Welcome/Welcome1.wml">Hello</a><br/>
+		<a href="Welcome/MultiCard.wml">Timer Example</a><br/>
+		<a href="Welcome/deck2a.wml">Multiple cards</a><br/>
+		<a href="Weather/weather.wml">Weather Forcast</a><br/>
+		<a href="Welcome/portuguese.wml">Language Example</a><br/>
+
+		<do type="prev" label="Back">
+			<prev/>
+		</do>
+	</p>
+  </card>
+</wml> 

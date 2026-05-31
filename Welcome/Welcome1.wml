@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+
+<wml>
+
+	<card id="card1" title="Hello...">
+		<p>
+			<img src="mobidoll.wbmp" alt="GoodMorning"/>
+		</p>
+		<p>
+			Have
+			<em>
+				&nbsp;<u>fun</u>&nbsp; 
+				with our
+					<strong>
+							Mobile
+					</strong>
+				<i> 
+							Internet
+				</i>
+				<b>
+					Tools!
+				</b>
+			</em>
+		</p>
+	</card>
+
+</wml>

@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.3//EN" "http://www.wapforum.org/DTD/wml13.dtd"> 
+
+<wml>
+  <head>
+    <meta forua="true" http-equiv="Cache-Control" content="max-age=3600"/>
+  </head>
+<card id="card1" ontimer="#card2" title="">
+    <timer value="20"/>
+    <p align="center">
+<em><b>Red Sox<br/>Spring Training<br/>2001</b></em>
+    </p>
+  </card>
+  <card id="card2" ontimer="#menu" title="">
+    <timer value="20"/>
+    <p align="center">
+      <img src="logo.wbmp" alt="Boston Red Sox"/>
+      <br/>
+    </p>
+  </card>
+
+  <card id="menu" title="Boston Red Sox">
+    <p align="left"><small><b>Spring Training '01</b><br/>
+      <anchor title="Scoreboard" accesskey="1">1 Scoreboard<go href="scoreboard.wml"/></anchor>
+      <br/>
+      <anchor title="Standings" accesskey="2">2 Standings<go href="standings.wml"/></anchor>
+      <br/>
+      <anchor title="Depth Chart" accesskey="3">3 Depth Chart<go href="depthchart.wml"/></anchor>
+      <br/>
+      <anchor title="Schedule" accesskey="4">4 Schedule<go href="schedule.wml"/></anchor>
+      <br/>
+		<anchor title="Tix" accesskey="5">5 Tickets<go href="tickets.wml"/></anchor>
+      <br/>
+			<anchor title="Minors" accesskey="6">6 Minor Leagues<go href="minors.wml"/></anchor>
+      <br/>
+    </small></p>
+  </card>
+
+</wml>
+

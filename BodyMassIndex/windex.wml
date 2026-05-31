@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+
+<wml>  
+	<card id="card1" title="Body Mass Index" newcontext="true"> 
+	<p>
+
+		Height (cm):<input format="N*M" name="height" title="Height in cm:" value="0"/><br/>
+		Weight (kg):<input format="N*M" name="weight" title="Weight in kg:" value="0"/> 
+		Classification: <br/><b>$(result)</b>
+
+		<do type="accept" name="cal" label="Calculate">
+			<go href="windex.wmls#calculate('$(height)', '$(weight)')"/>
+		</do>
+
+		<do type="accept" name="fm" label="Feet to cm">
+			<go href="#card2"/>
+		</do>
+
+		<do type="accept" name="pk" label="Pounds to kg">
+			<go href="#card3"/>
+		</do>
+
+	</p>
+	</card>
+
+	<card id="card2" title="Convert Height">
+	<p>
+
+		Feet:   <input format="N*M" name="feet"   title="Number of feet:" value="0"/> <br/>
+		Inches: <input format="N*M" name="inches" title="Number of inches:" value="0"/> <br/>
+		Height in cm = $(ht_cm).
+
+		<do type="accept" label="Convert to cm">
+			<go href="windex.wmls#convertHeight('height','ht_cm',$(feet),$(inches))">
+			</go>
+		</do>
+
+		<do type="prev" label="Back">
+			<prev/>
+		</do>
+
+	</p>
+	</card>
+
+	<card id="card3" title="Convert Weight">
+	<p>
+
+		Pounds: <input format="N*M" name="pounds" title="Weight in pounds:"/> <br/>
+		Weight in kg = $(wt_kg).
+
+		<do type="accept" label="Convert to kg">
+			<go href="windex.wmls#convertWeight('weight','wt_kg',$(pounds))">
+			</go>
+		</do>
+
+		<do type="prev" label="Back">
+			<prev/>
+		</do>
+
+	</p>
+	</card>
+
+</wml> 

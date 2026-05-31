@@ -1,0 +1,47 @@
+<?xml version="1.0"?> 
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml"> 
+ 
+<wml>
+  <card id="card1" title="Spring Schedule" newcontext="true">
+    <p>
+		<small>Select date:</small></p><p>
+		<select name="date" tabindex="2">
+				<option> </option>
+				<option value="0315">March 15</option>
+				<option value="0316">March 16</option>
+				<option value="0317">March 17</option>
+				<option value="0318">March 18</option>
+				<option value="0319">March 19</option>
+				<option value="0321">March 21</option>
+				<option value="0322">March 22</option>
+				<option value="0323">March 23</option>
+				<option value="0324">March 24</option>
+				<option value="0325">March 25</option>
+				<option value="0326">March 26</option>
+				<option value="0327">March 27</option>
+				<option value="0328">March 28</option>
+				<option value="0329">March 29</option>
+				<option value="0330">March 30</option>
+				<option value="0331">March 31</option>
+</select>
+<small>Game: $(game)</small><br/>
+
+    </p>
+
+<p><small><a href="schedule.wmls#game('game','$(date)')" title="Get">Get</a></small></p>
+	<p>
+
+		<do type="accept" label="Get">
+			<go href="schedule.wmls#game('game','$(date)')"/>
+		</do>
+</p>
+ <p><small><anchor title="Menu">Main Menu<go href="index.wml#menu"/></anchor></small>
+</p>
+    <p>
+      <do type="prev" label="Back"><prev/></do>
+    </p>
+  </card>
+
+</wml>
+
+
